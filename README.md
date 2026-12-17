@@ -1,0 +1,1 @@
+# akilli-havalandirma-arazi
